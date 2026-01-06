@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome Entry</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        body{
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #ff5fa2, #ff9acb);
+            font-family: 'Poppins', sans-serif;
+            color: white;
+            text-align: center;
+        }
+
+        .container{
+            animation: fadeIn 1.5s ease;
+            max-width: 700px;
+            padding: 20px;
+        }
+
+        .top-text{
+            font-size: 26px;
+            font-weight: 600;
+            margin-bottom: 20px;
+            animation: slideDown 1.2s ease;
+        }
+
+        h1{
+            font-size: 42px;
+            margin-bottom: 30px;
+            animation: zoomIn 1.5s ease;
+        }
+
+        button{
+            padding: 15px 45px;
+            font-size: 20px;
+            font-weight: 600;
+            border: none;
+            border-radius: 40px;
+            background-color: white;
+            color: #ff3f8e;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        button:hover{
+            transform: scale(1.1);
+            background-color: #ffe6f0;
+        }
+
+        .message{
+            display: none;
+            margin-top: 30px;
+            font-size: 20px;
+            line-height: 1.6;
+            animation: fadeIn 1.2s ease;
+        }
+
+        .credit{
+            margin-top: 25px;
+            font-size: 16px;
+            opacity: 0.9;
+        }
+
+        @keyframes fadeIn{
+            from{opacity: 0;}
+            to{opacity: 1;}
+        }
+
+        @keyframes slideDown{
+            from{opacity: 0; transform: translateY(-40px);}
+            to{opacity: 1; transform: translateY(0);}
+        }
+
+        @keyframes zoomIn{
+            from{opacity: 0; transform: scale(0.7);}
+            to{opacity: 1; transform: scale(1);}
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="top-text">
+        Kya aap ready ho kal ke liye?
+    </div>
+
+    <h1>
+        Welcome <br>
+        sabhi bhayoo ko mere
+    </h1>
+
+    <button onclick="showMessage()">YES</button>
+
+    <div class="message" id="msg">
+        Bhayoo kal hamara video aane wala hai <br>
+        usko sabhi dekho, like kro, share kro 🙏
+
+        <div class="credit">
+            from Naresh <br>
+            Admin of Baalester Group
+        </div>
+    </div>
+
+</div>
+
+<script>
+    function showMessage(){
+        document.getElementById("msg").style.display = "block";
+    }
+</script>
+
+</body>
+</html>
